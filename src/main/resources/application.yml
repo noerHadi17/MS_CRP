@@ -42,6 +42,10 @@ logging:
     reactor.netty: ERROR
     org.springframework.web: INFO
     com.wms.crp: INFO
+#    GatewayFilter
+gateway:
+  allowed-host: localhost
+  allowed-port: 8080
 
 management:
   endpoints:
